@@ -5,7 +5,7 @@
 👩‍💻 Founder & CEO @ ApolloTech  
 🌐 [www.tecnologiasapollo.com.br](https://www.tecnologiasapollo.com.br)
 
-🐍 Python | JavaScript | TypeScript | AWS
+🐍 Python | JavaScript | TypeScript 
 
 💡 Transformando problemas reais em soluções tecnológicas.
 
