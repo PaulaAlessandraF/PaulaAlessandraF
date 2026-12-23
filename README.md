@@ -3,7 +3,7 @@
 💻 **Engenharia da Computação | Engenharia de Software**  
 🚀 Desenvolvedora de Software | Criadora de Produtos Digitais  
 👩‍💻 Founder & CEO @ ApolloTech  
-🌐 [www.apollotech.com.br](https://www.apollotech.com.br)
+🌐 [www.tecnologiasapollo.com.br](https://www.tecnologiasapollo.com.br)
 
 🐍 Python | JavaScript | TypeScript | AWS
 
